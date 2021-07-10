@@ -19,4 +19,4 @@
         2. Kubelet: 
              - Interacts with both container and node.
              -  Starts the pod with container inside.
-        3. 
+        3. Kube proxy: The Kubernetes network proxy runs on each node. Intelligent request forwarding to pods.
