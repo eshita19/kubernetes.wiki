@@ -9,3 +9,14 @@
  3. **ConfigMap**: Kind of config property file which maintains the configuration.
  4. **Secret**: Config property  were we can maintain passwords, which is base64 encoded.
  5. **External Service/ Ingress**: To make service accessible over wwww.
+ 6. **Volume**:  
+ 7. **Deployment**: Blueprint for deployment.
+ 8. **Statefulset**: Blueprint for stateful deployment.
+ 9. **Worker machine in keeping you k8s cluster**:
+     - Each node has multiple pods on it.
+     - 3 processes installed on each node -
+        1. Container runtime.
+        2. Kubelet: 
+             - Interacts with both container and node.
+             -  Starts the pod with container inside.
+        3. 
