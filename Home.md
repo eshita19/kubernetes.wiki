@@ -8,3 +8,4 @@
  2. **Service**: Wrapper over each pod to maintain the static IP.(Even if the pod goes down the IP will be maintained of other pod)
  3. **ConfigMap**: Kind of config property file which maintains the configuration.
  4. **Secret**: Config property  were we can maintain passwords, which is base64 encoded.
+ 5. **External Service/ Ingress**: To provide domain name to each pod. 
