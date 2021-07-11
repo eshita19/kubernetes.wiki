@@ -32,7 +32,7 @@
    - **Minicube**: Create a kubernets cluser including master and worker nodes in a single virtual box. This is for testing purpose.
 12. **Kubectl**: Command line tool for k8s cluster, to create diff components.
 
-13. **Commands**
+13. **Commands**: https://gitlab.com/nanuchi/youtube-tutorial-series/-/blob/master/basic-kubectl-commands/cli-commands.md
     - Install a hypervisor: _brew install hyperkit_
     - Install minicube: _brew install minicube_ (This also install kubectl)
     - Start minicube: minikube start --vm-driver=hyperkit
