@@ -32,3 +32,8 @@
    - **Minicube**: Create a kubernets cluser including master and worker nodes in a single virtual box. This is for testing purpose.
 12. **Kubectl**: Command line tool for k8s cluster, to create diff components.
 
+13. **Commands**
+    - _Install a hypervisor_: brew install hyperkit
+    - _Install minicube_: brew install minicube
+
+
