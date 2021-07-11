@@ -23,6 +23,8 @@
 10. **Master nodes**:  
       - Manages a group of worker nodes in kubernetes cluster.
       - Components of master node:
-          1. Api server: Acts as front controller for all the requests(pod create/restart) which comes to the cluster.
-          2. Scheduler: Identifies the node in which new pod has to be deployed.  
+          1. **Api server**: Acts as front controller for all the requests(pod create/restart) which comes to the cluster. API server validates request and then handovers request to other component.
+          2. **Scheduler**: Identifies the node(checks resources available) in which new pod has to be deployed and informs the kubelet in the particular node to create the node. Api server -> Scheduler -> Kubelet. 
+          3.  **Control Manager**: Detects state changes in cluster(pod crashed) and if pod has to be recreated, it ask scheduler to schedule a new pod.
+          4. **etcd**: It is the cluster main. It stores the cluster state as key value store. Scheduler uses etcd to identify the node in which pod has to be created.
 
