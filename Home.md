@@ -12,7 +12,7 @@
  6. **Volume**:  
  7. **Deployment**: Blueprint for deployment.
  8. **Statefulset**: Blueprint for stateful deployment.
- 9. **Worker machine in keeping you k8s cluster**:
+ 9. **Worker nodes/machine in keeping you k8s cluster**:
      - Each node has multiple pods on it.
      - 3 processes installed on each node -
         1. Container runtime.
@@ -20,5 +20,9 @@
              - Interacts with both container and node.
              - Starts the pod with container inside.
         3. Kube proxy: The Kubernetes network proxy runs on each node. Intelligent request forwarding to pods.
-10. **Master nodes**: 
+10. **Master nodes**:  
+      - Manages a group of worker nodes in kubernetes cluster.
+      - Components of master node:
+          1. Api server: Acts as front controller for all the requests(pod create/restart) which comes to the cluster.
+          2. Scheduler: Identifies the node in which new pod has to be deployed.  
 
