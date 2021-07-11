@@ -35,5 +35,6 @@
 13. **Commands**
     - Install a hypervisor: _brew install hyperkit_
     - Install minicube: _brew install minicube_ (This also install kubectl)
+    - Start minicube: minikube start --vm-driver=hyperkit
 
 
