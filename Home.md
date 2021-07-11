@@ -33,7 +33,7 @@
 12. **Kubectl**: Command line tool for k8s cluster, to create diff components.
 
 13. **Commands**
-    - _Install a hypervisor_: brew install hyperkit
-    - _Install minicube_: brew install minicube
+    - Install a hypervisor: _brew install hyperkit_
+    - Install minicube: _brew install minicube_ (This also install kubectl)
 
 
