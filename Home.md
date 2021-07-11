@@ -30,5 +30,5 @@
 
 11. Local setup:
    - **Minicube**: Create a kubernets cluser including master and worker nodes in a single virtual box. This is for testing purpose.
-   - **Kubectl**: Command line tool for k8s cluster, to create diff components.
+12. **Kubectl**: Command line tool for k8s cluster, to create diff components.
 
