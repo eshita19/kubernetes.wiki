@@ -28,3 +28,5 @@
           3.  **Control Manager**: Detects state changes in cluster(pod crashed) and if pod has to be recreated, it ask scheduler to schedule a new pod.
           4. **etcd**: It is the cluster main. It stores the cluster state as key value store. Scheduler uses etcd to identify the node in which pod has to be created.
 
+11. **Minicube**: Create a kubernets cluser including master and worker nodes in a single virtual box. This is for testing purpose.
+
