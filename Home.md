@@ -11,6 +11,7 @@
  5. **External Service/ Ingress**: To make service accessible over wwww. Kubernetes Ingress is an API object that provides routing rules to manage external users' access to the services in a Kubernetes cluster
  6. **Volume**:  
  7. **Deployment**: Blueprint for deployment.
+ 8. **ReplicSet**: Each deployment can specify a replicaset - replicas of pods to be maintained.
  8. **Statefulset**: Blueprint for stateful deployment.
  9. **Worker nodes/machine in keeping you k8s cluster**:
      - Each node has multiple pods on it.
