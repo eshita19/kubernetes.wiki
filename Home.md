@@ -42,10 +42,12 @@
      - Configuration file has 3 parts - metadata, specification and status.
 
 15. **Kubernetes Namespaces**:
+``
   emathur@EMATHUR-M-K13Z kubernetes % kubectl get namespaces
 NAME              STATUS   AGE
 default           Active   14d
 kube-node-lease   Active   14d
 kube-public       Active   14d
 kube-system       Active   14d
+``
 
