@@ -41,13 +41,7 @@
      - Apply deployment. - kubectl apply -f [filename]
      - Configuration file has 3 parts - metadata, specification and status.
 
-15. **Kubernetes Namespaces**:
-``
-  emathur@EMATHUR-M-K13Z kubernetes % kubectl get namespaces
-NAME              STATUS   AGE
-default           Active   14d
-kube-node-lease   Active   14d
-kube-public       Active   14d
-kube-system       Active   14d
-``
+15. **Kubernetes Namespaces**: Groups the Kubernetes cluster to sub clusters.
+  - kube-system - Contains the master nodes and other processes.
+  - kube-public - Contains other config maps
 
