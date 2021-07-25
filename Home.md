@@ -39,4 +39,5 @@
     - Start minicube: minikube start --vm-driver=hyperkit
 14.  **Deployment Config file**:
      - Apply deployment. - kubectl apply -f [filename]
+     - Configuration file has 3 parts - metadata, specification and status.
 
